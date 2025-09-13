@@ -1,0 +1,2 @@
+# Google-Playstore-Analysis
+Analyzed 10,000+ Google Play Store apps using SQL (SQLite) and Power BI to uncover trends in installs, category performance, pricing models, and app popularity. Cleaned and transformed messy data (e.g., “1,000,000+” installs → integers, KB/MB standardization) and built an interactive dashboard highlighting category leaders, free vs. paid adoption, top apps per category, and correlations between size, ratings, and installs. Demonstrates SQL, data visualization, and business insight .
